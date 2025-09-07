@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- Allow the app to force device lock -->
+        <force-lock />
+        <!-- Allow the app to perform factory reset (use carefully!) -->
+        <wipe-data />
+        <!-- Allow the app to reset device password -->
+        <reset-password />
+        <!-- Allow the app to disable camera -->
+        <disable-camera />
+    </uses-policies>
+</device-admin>
